@@ -537,6 +537,10 @@ h3 {
   background: #fff;
 }
 
+.paper-thumb-flow img {
+  transform: scaleY(1.15);
+}
+
 .paper-thumb-flow .venue-badge {
   min-height: 20px;
   padding: 2px 8px;
