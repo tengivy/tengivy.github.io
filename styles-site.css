@@ -538,13 +538,8 @@ h3 {
 }
 
 .paper-thumb-flow img {
+  object-position: center 63%;
   transform: scaleY(1.15);
-}
-
-.paper-thumb-flow .venue-badge {
-  min-height: 20px;
-  padding: 2px 8px;
-  font-size: 13px;
 }
 
 .venue-badge {
