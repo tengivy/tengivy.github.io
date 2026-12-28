@@ -537,25 +537,10 @@ h3 {
   background: #fff;
 }
 
-.paper-thumb-flow {
-  display: grid;
-  grid-template-rows: minmax(0, 1fr) 18px;
-  padding-top: 20px;
-  background: white;
-}
-
 .paper-thumb-flow .venue-badge {
   min-height: 20px;
   padding: 2px 8px;
   font-size: 13px;
-}
-
-.paper-thumb-flow figcaption {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  text-align: center;
-  color: #697482;
-  font: 400 10px/18px Arial, sans-serif;
 }
 
 .venue-badge {
