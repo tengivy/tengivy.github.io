@@ -537,6 +537,17 @@ h3 {
   background: #fff;
 }
 
+.paper-thumb.paper-thumb-stacked {
+  height: auto;
+  aspect-ratio: auto;
+  padding-top: 30px;
+  background: #fff;
+}
+
+.paper-thumb-stacked img {
+  height: auto;
+}
+
 .venue-badge {
   position: absolute;
   top: 0;
